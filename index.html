@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C.O.V.E. – voice co-pilot for Elite Dangerous</title>
+<meta name="description" content="C.O.V.E. (COpiloto Virtual de Elite) is a voice co-pilot for Elite Dangerous on PC, used privately by our squadron.">
+<style>
+  :root { --fondo: #0c1013; --texto: #ece6da; --suave: #a9a297; --naranja: #ff8a00; --linea: #2a2f33; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fondo); color: var(--texto); font: 17px/1.6 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 { font-size: 40px; letter-spacing: .06em; margin: 0 0 4px; color: var(--naranja); }
+  .sub { color: var(--suave); margin: 0 0 32px; }
+  h2 { font-size: 20px; margin: 36px 0 10px; border-bottom: 1px solid var(--linea); padding-bottom: 6px; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  code { background: #1b2024; padding: 1px 6px; border-radius: 4px; }
+  .es { color: var(--suave); }
+  footer { margin-top: 48px; font-size: 13px; color: var(--suave); border-top: 1px solid var(--linea); padding-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>C.O.V.E.</h1>
+  <p class="sub">COpiloto Virtual de Elite · a voice co-pilot for Elite Dangerous (PC)</p>
+
+  <p>C.O.V.E. is a desktop assistant for Elite Dangerous on Windows. Commanders talk to it in Spanish and it answers out loud: it explains what is going on in their game, looks up markets, systems and Powerplay, and operates the ship and the in-game menus on request. It is used privately by the members of our squadron and is not sold or distributed to the public.</p>
+
+  <h2>What it uses from the game</h2>
+  <ul>
+    <li>The local game journal and status files on the commander's own PC, read-only.</li>
+    <li>With the commander's consent, the Frontier Companion API (scopes <code>auth</code> and <code>capi</code>): profile, market, shipyard and outfitting of the station where they are docked, fleet carrier, squadron and community goals. The commander signs in on Frontier's own page; C.O.V.E. never sees their password.</li>
+  </ul>
+
+  <h2>Privacy</h2>
+  <ul>
+    <li>The data stays on the commander's PC. The Frontier sign-in token is kept in the Windows Credential Manager.</li>
+    <li>Nothing is shared unless the commander switches it on. Optional sharing, each with its own switch and off by default: station market, shipyard and outfitting data and system data to <a href="https://eddn.edcd.io/">EDDN</a> (without personal data, as EDMarketConnector does), the commander's own log to EDSM with their own EDSM key, and fleet carrier and biology scans to EDAstro.</li>
+    <li>Only live game data is used; never beta or Legacy data. Requests to Frontier are limited to what is needed, at most once a minute for the same data.</li>
+  </ul>
+
+  <h2 class="es">En español</h2>
+  <p class="es">C.O.V.E. es un copiloto con voz para Elite Dangerous en PC, de uso privado dentro de nuestro escuadrón. Lee el diario del juego en el PC de cada comandante y, si este lo autoriza, su cuenta de Frontier (perfil, mercado, astillero y equipamiento de la estación donde está atracado, portanaves, escuadrón y objetivos comunitarios). Los datos se quedan en su PC; solo se comparte lo que cada uno active, y nada viene activado de serie.</p>
+
+  <footer>
+    C.O.V.E. is not affiliated with or endorsed by Frontier Developments. Elite Dangerous © Frontier Developments plc. All rights reserved.
+    'Elite', the Elite logo, the Elite Dangerous logo, 'Frontier' and the Frontier logo are registered trademarks of Frontier Developments plc.
+  </footer>
+</main>
+</body>
+</html>
